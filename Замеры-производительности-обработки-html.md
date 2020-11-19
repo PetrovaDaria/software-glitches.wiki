@@ -22,6 +22,7 @@
 Поиск нужных слов в массивах.
 Есть список слов, обозначающих software, и список слов, обознающих баги.
 слова-software|слова-баги
+---|---
 software|glitch
 hardware|bug
 technology|outage
